@@ -1,0 +1,46 @@
+/* Global styles */
+.App {
+  min-height: 100vh;
+  background: rgb(var(--background));
+}
+
+button {
+  transition-property: background-color, border-color, color, filter;
+  transition-duration: 150ms;
+  transition-timing-function: ease-out;
+}
+
+button:hover:not(:disabled) {
+  filter: brightness(0.96);
+}
+
+input:hover:not(:disabled),
+textarea:hover:not(:disabled),
+select:hover:not(:disabled) {
+  border-color: rgb(var(--border-strong));
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgb(var(--background-secondary));
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgb(var(--border-strong));
+  border-radius: var(--radius-control);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgb(var(--foreground-secondary));
+}
+
+/* Selection styling */
+::selection {
+  background: rgb(var(--surface-purple));
+  color: rgb(var(--foreground));
+}
